@@ -165,5 +165,14 @@ starwars-api/
 └── tsconfig.json
 
 
-### 8. Licencia
+### 8. Contribuciones
+
+Este proyecto acepta contribuciones. Para contribuir:
+1. Haz fork del repositorio
+2. Crea una rama feature (`git checkout -b feature/nueva-funcionalidad`)
+3. Haz commit de tus cambios
+4. Push a la rama
+5. Abre un Pull Request
+
+### 9. Licencia
 Este proyecto está licenciado bajo la Licencia MIT.
